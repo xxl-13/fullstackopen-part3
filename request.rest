@@ -5,10 +5,10 @@ GET http://localhost:3001/api/persons
 GET http://localhost:3001/info
 
 ### Get a single person
-GET http://localhost:3001/api/persons/1
+GET http://localhost:3001/api/persons/6767fb09a4658f8f58074903
 
 ### Delete a person
-DELETE http://localhost:3001/api/persons/1
+DELETE http://localhost:3001/api/persons/6767fb09a4658f8f58074903
 
 ### Add a new person
 POST http://localhost:3001/api/persons
